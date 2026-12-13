@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <title>TideNav</title>
+  <rect x="2" y="2" width="60" height="60" rx="13" fill="#102e46"/>
+  <path d="M32 8 47 39 32 32 17 39Z" fill="#ffffff"/>
+  <path d="M 10 43 C 18 35 24 51 32 43 C 40 35 46 51 54 43 L 54 48 C 46 56 40 40 32 48 C 24 56 18 40 10 48 Z
+           M 10 52 C 18 44 24 60 32 52 C 40 44 46 60 54 52 L 54 57 C 46 65 40 49 32 57 C 24 65 18 49 10 57 Z"
+        fill="#45dcce"/>
+</svg>

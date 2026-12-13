@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 350">
+<defs>
+<linearGradient id="sea" x2="1" y2="1"><stop stop-color="#0d3652"/><stop offset="1" stop-color="#12647b"/></linearGradient>
+<pattern id="grid" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M70 0H0V70" fill="none" stroke="#92e7ee" opacity=".22"/></pattern>
+<path id="coast" d="M-50 67Q87 44 59 91T118 123L143 150Q131 174 75 172T19 213L36 251Q25 267 -50 280Z M190 -45Q164 22 212 30L241 28Q250 59 295 41L366 -45Z M640 25L550 42Q537 70 568 85L526 109Q509 143 565 147L635 184Z M646 226Q545 177 506 211L491 240Q447 258 429 245T356 258L374 283Q427 303 348 327L304 397H650Z M162 369Q205 299 228 322L256 368Z"/>
+<g id="flow" stroke="#88ede2" opacity=".67" fill="none" stroke-linecap="round" stroke-width="2"><path d="M0 0h32l-7-5m7 5-7 5"/></g>
+</defs>
+<rect width="600" height="350" fill="url(#sea)"/>
+<rect width="600" height="350" fill="url(#grid)"/>
+<g stroke-linejoin="round" fill="none">
+<use href="#coast" stroke="#27788b" stroke-width="66"/>
+<use href="#coast" stroke="#40969f" stroke-width="38"/>
+<use href="#coast" stroke="#71c7bd" stroke-width="14"/>
+<use href="#coast" stroke="#dcf2d8" stroke-width="3" fill="#afcfb3"/>
+</g>
+<use href="#flow" transform="translate(107 83) rotate(-25)"/>
+<use href="#flow" transform="translate(195 132) rotate(-40)"/>
+<use href="#flow" transform="translate(254 108) rotate(-10)"/>
+<use href="#flow" transform="translate(200 276) rotate(-18)"/>
+<use href="#flow" transform="translate(263 254) rotate(-12)"/>
+<use href="#flow" transform="translate(344 210) rotate(-24)"/>
+<use href="#flow" transform="translate(427 163) rotate(-14)"/>
+<use href="#flow" transform="translate(365 61) rotate(10)"/>
+<path d="M82 251L178 206 309 178 387 101 493 73" fill="none" stroke="#65ffe3" stroke-width="4" stroke-dasharray="9 6"/>
+<g fill="#102e46" stroke="#65ffe3" stroke-width="3"><circle cx="178" cy="206" r="5"/><circle cx="387" cy="101" r="5"/></g>
+<g fill="#fff" font-family="Arial,sans-serif" font-weight="bold" text-anchor="middle">
+<circle cx="82" cy="251" r="15"/><circle cx="493" cy="73" r="15"/>
+<text x="82" y="257" fill="#102e46">A</text><text x="493" y="79" fill="#102e46">B</text>
+<text x="44" y="26" font-size="12">N</text><path d="M44 31L36 54 44 49 52 54Z"/>
+<g transform="translate(308 175) rotate(43)"><circle r="37" fill="#55efdb" opacity=".18"/><path d="M0 -28L19 19 0 11 -19 19Z" stroke="#103951" stroke-width="3"/></g>
+</g></svg>

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TideNav – OpenCPN plugin for passage planning with currents</title>
+<meta name="description" content="Compare departure times and ETAs on your OpenCPN route with TideNav. Preview surface currents, wind and waves. Download the Linux Flatpak beta.">
+<link rel="canonical" href="https://steilebank.github.io/tidenav-releases/">
+<link rel="icon" href="tidenav.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav>
+<a class="brand" href="./"><img src="tidenav.svg" width="38" height="38" alt="">TideNav</a>
+<a href="#planning">How it works</a><a href="#install">Install</a>
+<a href="https://github.com/SteileBank/tidenav-releases">GitHub ↗</a>
+</nav></header>
+<main>
+<section class="hero">
+<div>
+<div class="label">OpenCPN plugin</div>
+<h1>Plan your passage<br><em>with the current.</em></h1>
+<p>TideNav uses surface current forecasts to compare 25 departure times over 12 hours. See how each choice changes your arrival time and heading along your OpenCPN route.</p>
+<div class="actions"><a class="button" href="https://github.com/SteileBank/tidenav-releases/releases/download/0.12.0-beta.3/TideNav-0.12.0-beta.3_flatpak-x86_64-25.08-x86_64.tar.gz">↓ &nbsp; Download beta</a>
+<a href="#install">Install guide ↓</a></div>
+<small>0.12.0-beta.3 · Linux x86_64 · OpenCPN Flatpak 25.08</small>
+</div>
+<div class="demo">
+<img class="chart" src="passage.svg" width="600" height="350" alt="Illustration of a sailing passage between islands">
+<div class="control">
+<div class="row"><strong>Example passage</strong><small>Illustrative data · UTC</small></div>
+<div class="row times">
+<div><small>Departure</small><div role="group" aria-label="Example departure time, UTC">
+<button aria-pressed="false" data-eta="13:20" data-time="5h 20m">08:00</button>
+<button aria-pressed="true" data-eta="13:05" data-time="4h 05m">09:00</button>
+<button aria-pressed="false" data-eta="14:30" data-time="4h 30m">10:00</button>
+</div></div>
+<div class="row result" aria-live="polite" aria-atomic="true"><div><small>Duration</small><b id="duration">4h 05m</b></div><div><small>ETA</small><b id="eta">13:05</b></div></div>
+</div></div></div>
+</section>
+<div class="band" id="planning"><section>
+<h2>How TideNav works</h2>
+<div class="steps">
+<article><div class="label">01</div><h3>Choose a route</h3><p>Select an existing OpenCPN route. Enter your earliest departure in UTC and your speed through water in knots.</p></article>
+<article><div class="label">02</div><h3>Compare departures</h3><p>Select <strong>Update forecasts</strong>. Compare passage durations and arrival times to see when a favourable current could make a later start worthwhile.</p></article>
+<article><div class="label">03</div><h3>Review each leg</h3><p>Open the steering plan to check true heading and speed over ground. Move the UTC slider to preview currents on the chart.</p></article>
+</div></section></div>
+<section>
+<h2>Forecast coverage</h2>
+<div class="steps">
+<article><h3>Surface currents</h3><p>TideNav uses DMI DKSS, MET Norway Norkyst and Copernicus NWS where available. Copernicus SMOC provides global open-water coverage. Use local data in harbours and narrow channels.</p></article>
+<article><h3>Gaps in current data</h3><p>Check <strong>Forecast coverage</strong> before choosing a departure. TideNav assumes zero current in gaps, marks the ETA as conditional and excludes that departure from its fastest-passage recommendation.</p></article>
+<article><h3>Wind and waves</h3><p>Enable marine weather to see conditions at estimated waypoint arrival times. TideNav uses DMI WAM NSB for the North Sea and Baltic Sea, with NOAA GFS-Wave as a fallback. These layers do not affect the ETA calculation.</p></article>
+</div></section>
+<div id="install"><section class="split">
+<div><div class="label">Linux beta · 0.12.0-beta.3</div><h2>Install TideNav</h2>
+<p>For OpenCPN Flatpak on Linux x86_64 with Freedesktop runtime 25.08.</p>
+<a href="https://github.com/SteileBank/tidenav-releases/releases/tag/0.12.0-beta.3">Get the release files ↗</a></div>
+<ol><li>Download the installer ending in <code>flatpak-x86_64-25.08-x86_64.tar.gz</code> from the release assets. Keep the archive intact.</li>
+<li>In the OpenCPN plugin manager, choose <strong>Import plugin</strong> and select the downloaded archive.</li>
+<li>Enable TideNav and open it from the OpenCPN toolbar. Follow the same steps to upgrade.</li></ol>
+</section></div>
+</main>
+<footer><span>TideNav · GPL-3.0-or-later · Based on Mike Rossiter’s ShipDriver</span><a href="https://github.com/SteileBank/tidenav-releases/releases">Releases, source code and checksums ↗</a></footer>
+<script>
+const buttons = document.querySelectorAll('button');
+for (const button of buttons) {
+  button.addEventListener('click', () => {
+    for (const item of buttons) item.setAttribute('aria-pressed', String(item === button));
+    document.getElementById('eta').textContent = button.dataset.eta;
+    document.getElementById('duration').textContent = button.dataset.time;
+  });
+}
+</script>
+</body>
+</html>

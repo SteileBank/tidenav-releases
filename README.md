@@ -6,6 +6,8 @@ TideNav uses surface current forecasts to compare 25 departure times over
 for each departure, then inspect the true heading and speed over ground
 for each leg. Preview currents, wind and waves on the chart.
 
+[Explore the TideNav departure example and installation guide](https://steilebank.github.io/tidenav-releases/)
+
 ## Download and install TideNav for Linux
 
 **0.12.0-beta.3** is available for **OpenCPN Flatpak on Linux x86_64**, using

@@ -1,21 +1,21 @@
-# TideNav for OpenCPN
+# TideNav – OpenCPN plugin for passage planning with currents
 
-TideNav helps you plan a passage using surface current forecasts. It compares
-25 departure times over 12 hours and estimates arrival time, true heading
-and speed over ground along an existing OpenCPN route. You can inspect the
-selected departure's steering plan and preview currents, wind and waves on
-the chart.
+How much sooner could you arrive if you waited for a favourable current?
+TideNav uses surface current forecasts to compare 25 departure times over
+12 hours on an existing OpenCPN route. See the estimated arrival time (ETA)
+for each departure, then inspect the true heading and speed over ground
+for each leg. Preview currents, wind and waves on the chart.
 
-## Download and install
+## Download and install TideNav for Linux
 
 **0.12.0-beta.3** is available for **OpenCPN Flatpak on Linux x86_64**, using
-Freedesktop runtime **25.08**. [Download the beta installer](https://github.com/SteileBank/tidenav-releases/releases/download/0.12.0-beta.3/TideNav-0.12.0-beta.3_flatpak-x86_64-25.08-x86_64.tar.gz) · [Release notes](https://github.com/SteileBank/tidenav-releases/releases/tag/0.12.0-beta.3)
+Freedesktop runtime **25.08**. [Download TideNav for OpenCPN Flatpak (x86_64)](https://github.com/SteileBank/tidenav-releases/releases/download/0.12.0-beta.3/TideNav-0.12.0-beta.3_flatpak-x86_64-25.08-x86_64.tar.gz) · [Release notes](https://github.com/SteileBank/tidenav-releases/releases/tag/0.12.0-beta.3)
 
 1. Open OpenCPN's plugin manager and select **Import plugin**.
 2. Select the downloaded installer `.tar.gz` and enable TideNav.
 3. Open TideNav from the OpenCPN toolbar.
 
-Use the same import process when upgrading. [All releases](https://github.com/SteileBank/tidenav-releases/releases)
+Use the same import process when upgrading. [All TideNav releases](https://github.com/SteileBank/tidenav-releases/releases)
 
 ## Plan your first passage
 
